@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Site Interactif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ProjetWeb</div>
+        <ul class="nav-links">
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#">Projets</a></li>
+            <li><button id="theme-toggle">Changer de Mode</button></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Bienvenue sur mon site</h1>
+        <p>Une interface construite avec HTML, CSS et JavaScript.</p>
+        <button class="cta-btn" onclick="afficherMessage()">Cliquez-moi</button>
+    </header>
+
+    <section class="content">
+        <div class="card">
+            <h3>Performance</h3>
+            <p>Optimisé pour la rapidité et l'efficacité.</p>
+        </div>
+        <div class="card">
+            <h3>Design</h3>
+            <p>Une interface épurée et responsive.</p>
+        </div>
+        <div class="card">
+            <h3>Logique</h3>
+            <p>Interactions dynamiques avec JavaScript.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
